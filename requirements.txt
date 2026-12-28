@@ -1,0 +1,17 @@
+numpy>=1.26
+pandas>=2.1
+matplotlib>=3.8
+seaborn>=0.13
+plotly>=5.18
+altair>=5.2
+vl-convert-python>=1.2
+bokeh>=3.3
+plotnine>=0.12
+geopandas>=0.14
+folium>=0.15
+missingno>=0.5
+wordcloud>=1.9
+networkx>=3.2
+squarify>=0.4
+streamlit>=1.30
+dash>=2.15
